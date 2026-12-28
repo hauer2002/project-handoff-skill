@@ -21,6 +21,12 @@ Make one next action possible without making the recipient reread the conversati
 4. Give one executable next step. Include the input, expected output, destination, success check, and what must not change. Ask only for decisions or access that cannot be resolved independently. Before starting, check whether equivalent work has already begun.
 5. Read back the handoff. Verify references and preserve unrelated content. Keep this index current rather than creating stale copies.
 
+## Optional preflight before resuming
+
+When work depends on an approved input or may overlap another run, verify with the access already available. Opening the exact input establishes readability; without a trusted fingerprint, report its version as unverified. Report no active work observed only for a fresh query that fully covers the same work key. If the scope is incomplete, keep it unconfirmed, do not start duplicate work, and continue only with separately authorized, non-overlapping work.
+
+If the full repository is available, use the [read-only preflight and schema](references/preflight.md). A standalone copy of this skill can use the same checks manually. Preflight is not authorization to act.
+
 ## Minimal handoff
 
 - **Source of truth** — exact file or link, version, location, and access status.

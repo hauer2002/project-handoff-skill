@@ -1,0 +1,13 @@
+{
+  "work_key": "fictional/report-v4/read-only-review",
+  "observed_at": "2026-12-28T07:00:00Z",
+  "source": "Codex exact-thread read",
+  "scope_complete": false,
+  "tasks": [
+    {
+      "work_key": "fictional/report-v4/read-only-review",
+      "id": "fictional-turn",
+      "status": "inProgress"
+    }
+  ]
+}

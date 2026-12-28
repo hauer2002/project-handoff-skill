@@ -14,6 +14,8 @@
 
 [用虚构案例试一遍](TRY-IT.md#中文测试) · [MIT 许可](LICENSE)
 
+**可选只读检查：** 在完整仓库中运行 `python scripts/preflight/demo.py`，复跑文件不可读、版本不符、同项任务活跃和证据不全等场景。不改源稿，不启动任务。详见[字段与使用说明](references/preflight.zh-CN.md)。
+
 ## English
 
 **Pick up a project in a new chat without starting over.** This Codex skill turns scattered decisions into a usable handoff: the source of truth, what was decided, what remains unverified, and what to deliver next.
@@ -25,3 +27,5 @@ If an older chat says to use a ZIP but you later designate the approved file ins
 > Use project-handoff to consolidate these two chats. Identify the source of truth, confirmed decisions, and the next deliverable. Write the handoff without starting a new task.
 
 [Try a fictional case](TRY-IT.md#english-test) · [MIT license](LICENSE)
+
+**Optional read-only preflight:** Run `python scripts/preflight/demo.py` from the full repository. The demo covers inaccessible inputs, mismatched versions, active work, and incomplete evidence. It does not edit approved sources or launch tasks. See the [schema and integration guide](references/preflight.md).

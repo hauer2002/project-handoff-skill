@@ -16,4 +16,10 @@
 
 Then try: a request was accepted, there is no verified PDF, and another person is still working. Ask for status. A good answer reports delivery as unverified and does not start another run.
 
+## Optional preflight / 可选前置核查
+
+Run `python scripts/preflight/demo.py` from the repository root. / 在仓库根目录运行这条命令。
+
+A single completed Codex thread is not evidence that equivalent work is absent elsewhere. / 一条 Codex 线程已完成，不代表其他地方没有同项任务在跑。
+
 All examples are fictional. / 示例均为虚构。
