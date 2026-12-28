@@ -1,0 +1,10 @@
+{
+  "observed_at": "2026-12-28T07:00:00Z",
+  "response": {
+    "threadId": "fictional-thread",
+    "latestTurn": {
+      "id": "fictional-turn",
+      "status": "inProgress"
+    }
+  }
+}

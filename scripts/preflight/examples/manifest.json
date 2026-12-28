@@ -1,0 +1,7 @@
+{
+  "work_key": "fictional/report-v4/read-only-review",
+  "approved_file": {
+    "path": "approved.txt",
+    "sha256": "673567cb7de751fb9f60905e77d9f7361092bece58fa6b3fc6e194895efcceca"
+  }
+}
